@@ -1,0 +1,29 @@
+/* Authentication & Onboarding Pages */
+.auth-wrapper {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    align-items: center;
+}
+
+.auth-card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.auth-card .form-control {
+    padding: 0.65rem 0.9rem;
+    border-radius: 0.5rem;
+}
+
+.auth-card .form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+.auth-card .btn-warning,
+.auth-card .btn-dark {
+    padding: 0.7rem 1rem;
+    border-radius: 0.5rem;
+}

@@ -1,0 +1,38 @@
+/* Customer Menu, Cart & Checkout */
+.menu-card {
+    border: none;
+    border-radius: 0.85rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.menu-card img {
+    height: 185px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.03);
+}
+
+.nav-pills .nav-link {
+    border-radius: 2rem;
+    padding: 0.45rem 1.1rem;
+    font-size: 0.9rem;
+    transition: all 0.15s ease;
+}
+
+.cart-qty-input {
+    text-align: center;
+    font-weight: 600;
+}
+
+.list-group-item input[type="radio"]:checked + span strong {
+    color: #b45309;
+}

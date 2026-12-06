@@ -1,0 +1,29 @@
+/* Manager Portal & Operations Dashboard */
+.kpi-card {
+    border-left: 4px solid #ffc107 !important;
+    border-radius: 0.75rem;
+    transition: transform 0.18s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+}
+
+.kpi-card.kpi-revenue {
+    border-left-color: #198754 !important;
+}
+
+.kpi-card.kpi-queue {
+    border-left-color: #fd7e14 !important;
+}
+
+.dashboard-table th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6c757d;
+}
+
+.dashboard-table td {
+    vertical-align: middle;
+}
